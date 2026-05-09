@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIENDA | Premium Streetwear & Moda Urbana Elegante</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Descubre la colección exclusiva de TIENDA. Streetwear elegante de algodón pesado y confección premium. Diseños limpios de alta gama hechos para marcar la diferencia.">
+    <meta name="keywords" content="TIENDA, ropa de calle, streetwear elegante, hoodies de alta gama, moda urbana premium, ropa de marca, playeras pesadas">
+    <link rel="icon" type="image/png" href="./assets/mascot_elegant.png">
+    
+    <!-- Google Fonts: Montserrat (Bold & Elegant Headings) + Inter (Clean & Readable Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+    <!-- ==========================================
+       1. CABECERA PRINCIPAL (NAVBAR STICKY GLASS)
+       ========================================== -->
+    <header class="navbar-header" id="main-header">
+        <!-- Top bar with social networks and shipping notice -->
+        <div class="top-announcement-bar">
+            <div class="header-social-links">
+                <a href="#" aria-label="Facebook" class="social-icon"><i data-lucide="facebook"></i></a>
+                <a href="#" aria-label="Instagram" class="social-icon"><i data-lucide="instagram"></i></a>
+                <a href="#" aria-label="Twitter" class="social-icon"><i data-lucide="twitter"></i></a>
+                <a href="#" aria-label="Pinterest" class="social-icon"><i data-lucide="instagram"></i></a>
+            </div>
+            <p class="announcement-text">ENVÍOS GRATUITOS EN COMPRAS SUPERIORES A $100</p>
+            <span class="top-tag">TIENDA CO. 2026</span>
+        </div>
+
+        <div class="navbar-container">
+            <!-- Elegant Text Logo -->
+            <a href="#" class="brand-logo" id="brand-logo">
+                <span class="logo-main">TIENDA</span>
+                <span class="logo-sub">CLOTHING CO.</span>
+            </a>
+            
+            <!-- Desktop Navigation Menu -->
+            <nav class="desktop-nav" aria-label="Navegación principal">
+                <a href="#hero-area" class="nav-link active">NUEVO</a>
+                <a href="#hombre-section" class="nav-link">HOMBRE</a>
+                <a href="#mujer-section" class="nav-link">MUJER</a>
+                <a href="#trust-section" class="nav-link">VALORES</a>
+                <a href="#blog-section" class="nav-link">HISTORIA</a>
+                <a href="#footer-area" class="nav-link">TIENDAS</a>
+            </nav>
+            
+            <!-- Actions & Shopping Bag -->
+            <div class="navbar-actions">
+                <button class="action-btn" id="search-trigger" aria-label="Buscar"><i data-lucide="search"></i></button>
+                <button class="action-btn" aria-label="Mi Cuenta"><i data-lucide="user"></i></button>
+                <button class="action-btn" aria-label="Favoritos"><i data-lucide="heart"></i></button>
+                <button class="action-btn cart-btn" id="cart-drawer-trigger" aria-label="Ver Carrito">
+                    <i data-lucide="shopping-bag"></i>
+                    <span class="cart-count-badge" id="cart-counter">0</span>
+                </button>
+                <!-- Mobile Toggle Menu Button -->
+                <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Abrir Menú">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MENÚ LATERAL MÓVIL -->
+    <div class="mobile-nav-drawer" id="mobile-drawer">
+        <div class="drawer-header">
+            <span class="drawer-title">TIENDA</span>
+            <button class="drawer-close" id="mobile-close" aria-label="Cerrar Menú"><i data-lucide="x"></i></button>
+        </div>
+        <nav class="drawer-menu">
+            <a href="#hero-area" class="drawer-link">NUEVO</a>
+            <a href="#hombre-section" class="drawer-link">HOMBRE</a>
+            <a href="#mujer-section" class="drawer-link">MUJER</a>
+            <a href="#trust-section" class="drawer-link">VALORES</a>
+            <a href="#blog-section" class="drawer-link">HISTORIA</a>
+            <a href="#footer-area" class="drawer-link">TIENDAS</a>
+        </nav>
+        <div class="drawer-footer">
+            <p>SÍGUENOS EN REDES SOCIALES</p>
+            <div class="drawer-socials">
+                <a href="#"><i data-lucide="facebook"></i></a>
+                <a href="#"><i data-lucide="instagram"></i></a>
+                <a href="#"><i data-lucide="twitter"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main>
+
+        <!-- ==========================================
+           2. SECCIÓN HÉROE (SPLIT LAYOUT)
+           ========================================== -->
+        <section class="hero-section" id="hero-area">
+            <div class="hero-container">
+                <!-- Columna Izquierda: Bloques de texto e información -->
+                <div class="hero-content">
+                    <!-- Huge Background Text block REDS -->
+                    <div class="hero-huge-text" aria-hidden="true">REDS</div>
+                    
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span class="badge-label">NUEVA COLECCIÓN</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        <span class="title-main">ESTILO QUE DEFINE</span>
+                        <span class="title-accent">TU ACTITUD</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        Ropa urbana premium diseñada con algodón pesado de 280g. Cortes modernos que combinan comodidad excepcional y elegancia audaz para marcar tu propio ritmo en la ciudad.
+                    </p>
+                    
+                    <div class="hero-cta-wrapper">
+                        <a href="#hombre-section" class="btn-primary" id="hero-cta-btn">
+                            <span>VER COLECCIÓN</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <div class="guarantee-badge">
+                            <i data-lucide="sparkles"></i>
+                            <span>Calidad 100% Sostenible</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Columna Derecha: Imagen del Modelo con Marco Premium -->
+                <div class="hero-image-wrapper">
+                    <div class="image-frame-bg"></div>
+                    <div class="image-container">
+                        <img src="./assets/hero_model.png" alt="Modelo vistiendo ropa urbana elegante de la colección TIENDA" class="hero-img">
+                    </div>
+                    <div class="floating-spec-card">
+                        <span class="spec-label">COLECCIÓN PREMIUM 2026</span>
+                        <h3 class="spec-title">Sudadera Obsidian</h3>
+                        <p class="spec-desc">Algodón pesado cepillado hilado en anillo para un acabado liso impecable.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==========================================
+           3. MARQUESINA INFINITA (PROMO TEXTURIZADA)
+           ========================================== -->
+        <div class="infinite-marquee-section">
+            <div class="marquee-track">
+                <!-- Duplicate items for endless loops -->
+                <div class="marquee-item">REBAJAS EN ÚLTIMA EXISTENCIA <span class="marquee-divider">/</span></div>
+                <div class="marquee-item font-red">ENVÍOS GRATIS EN COMPRAS MAYORES A $100 <span class="marquee-divider">/</span></div>
+                <div class="marquee-item">TIENDA CLOTHING CO. <span class="marquee-divider">/</span></div>
+                <div class="marquee-item">CORTES OVERSIZE DE ALTA GAMA <span class="marquee-divider">/</span></div>
+                
+                <div class="marquee-item">REBAJAS EN ÚLTIMA EXISTENCIA <span class="marquee-divider">/</span></div>
+                <div class="marquee-item font-red">ENVÍOS GRATIS EN COMPRAS MAYORES A $100 <span class="marquee-divider">/</span></div>
+                <div class="marquee-item">TIENDA CLOTHING CO. <span class="marquee-divider">/</span></div>
+                <div class="marquee-item">CORTES OVERSIZE DE ALTA GAMA <span class="marquee-divider">/</span></div>
+            </div>
+        </div>
+
+
+        <!-- ==========================================
+           4. SECCIÓN HOMBRE (GRID ASIMÉTRICO)
+           ========================================== -->
+        <section class="collection-section" id="hombre-section">
+            <div class="container flex-layout">
+                <!-- Large Category Hero Banner (Left Side) -->
+                <div class="category-cover-card hombre-cover">
+                    <div class="cover-image-overlay"></div>
+                    <div class="vertical-title-container">
+                        <h2 class="vertical-title">HOMBRE</h2>
+                    </div>
+                    <div class="cover-content">
+                        <span class="cover-subtitle">ESSENTIALS</span>
+                        <h3 class="cover-title">DISEÑO CONTEMPORÁNEO</h3>
+                        <p class="cover-desc">Líneas limpias, materiales duraderos y siluetas holgadas.</p>
+                        <a href="#hombre-section" class="cover-link">Ver Todo <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- 2x2 Product Grid (Right Side) -->
+                <div class="products-grid">
+                    <!-- Producto 1 -->
+                    <div class="product-card" id="prod-1">
+                        <div class="product-image-area">
+                            <img src="./assets/prod1.png" alt="Sudadera Heavyweight Obsidian Negra" class="product-img">
+                            <span class="product-badge red">NUEVO</span>
+                            <div class="product-quick-actions">
+                                <button class="quick-btn buy-now-btn" data-id="1" data-name="Sudadera Heavyweight Obsidian" data-price="1150" aria-label="Añadir al Carrito">
+                                    <i data-lucide="shopping-bag"></i> Agregar
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info-area">
+                            <h4 class="product-name">Sudadera Heavyweight Obsidian</h4>
+                            <p class="product-category">PREMIUM HOODIES</p>
+                            <div class="product-price-row">
+                                <span class="price-current">$1,150.00</span>
+                                <span class="price-old">$1,450.00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 2 -->
+                    <div class="product-card" id="prod-2">
+                        <div class="product-image-area">
+                            <img src="./assets/prod2.png" alt="Playera Oversize Shadow Negra" class="product-img">
+                            <div class="product-quick-actions">
+                                <button class="quick-btn buy-now-btn" data-id="2" data-name="Playera Oversize Shadow" data-price="490" aria-label="Añadir al Carrito">
+                                    <i data-lucide="shopping-bag"></i> Agregar
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info-area">
+                            <h4 class="product-name">Playera Oversize Shadow</h4>
+                            <p class="product-category">CLASSIC TEES</p>
+                            <div class="product-price-row">
+                                <span class="price-current">$490.00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 3 -->
+                    <div class="product-card" id="prod-3">
+                        <div class="product-image-area">
+                            <img src="./assets/prod3.png" alt="Chaqueta Varsity Crimson" class="product-img">
+                            <span class="product-badge grey">EDICIÓN LIMITADA</span>
+                            <div class="product-quick-actions">
+                                <button class="quick-btn buy-now-btn" data-id="3" data-name="Chaqueta Varsity Crimson" data-price="1890" aria-label="Añadir al Carrito">
+                                    <i data-lucide="shopping-bag"></i> Agregar
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info-area">
+                            <h4 class="product-name">Chaqueta Varsity Crimson</h4>
+                            <p class="product-category">JACKETS</p>
+                            <div class="product-price-row">
+                                <span class="price-current">$1,890.00</span>
+                                <span class="price-old">$2,200.00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 4 -->
+                    <div class="product-card" id="prod-4">
+                        <div class="product-image-area">
+                            <img src="./assets/prod4.png" alt="Gorra Minimalist Strapback" class="product-img">
+                            <div class="product-quick-actions">
+                                <button class="quick-btn buy-now-btn" data-id="4" data-name="Gorra Minimalist Strapback" data-price="350" aria-label="Añadir al Carrito">
+                                    <i data-lucide="shopping-bag"></i> Agregar
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info-area">
+                            <h4 class="product-name">Gorra Minimalist Strapback</h4>
+                            <p class="product-category">ACCESORIOS</p>
+                            <div class="product-price-row">
+                                <span class="price-current">$350.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==========================================
+           5. SECCIÓN MUJER (INVERTIDA / REVERSA)
+           ========================================== -->
+        <section class="collection-section bg-light" id="mujer-section">
+            <div class="container flex-layout reverse-flex">
+                <!-- Large Category Hero Banner (Right Side) -->
+                <div class="category-cover-card mujer-cover">
+                    <div class="cover-image-overlay"></div>
+                    <div class="vertical-title-container">
+                        <h2 class="vertical-title">MUJER</h2>
+                    </div>
+                    <div class="cover-content">
+                        <span class="cover-subtitle">STYLISH</span>
+                        <h3 class="cover-title">COMODIDAD SOFISTICADA</h3>
+                        <p class="cover-desc">Prendas versátiles diseñadas para el movimiento y la elegancia diaria.</p>
+                        <a href="#mujer-section" class="cover-link">Ver Todo <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- 2x2 Product Grid (Left Side) -->
+                <div class="products-grid">
+                    <!-- Producto 5 -->
+                    <div class="product-card" id="prod-5">
+                        <div class="product-image-area">
+                            <img src="./assets/prod5.png" alt="Chaqueta Rompevientos Onyx" class="product-img">
+                            <span class="product-badge red">DESTACADO</span>
+                            <div class="product-quick-actions">
+                                <button class="quick-btn buy-now-btn" data-id="5" data-name="Chaqueta Rompevientos Onyx" data-price="1690" aria-label="Añadir al Carrito">
+                                    <i data-lucide="shopping-bag"></i> Agregar
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info-area">
+                            <h4 class="product-name">Chaqueta Rompevientos Onyx</h4>
+                            <p class="product-category">JACKETS</p>
+                            <div class="product-price-row">
+                                <span class="price-current">$1,690.00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 6 -->
+                    <div class="product-card" id="prod-6">
+                        <div class="product-image-area">
+                            <img src="./assets/prod6.png" alt="Sudadera Crop Minimalist" class="product-img">
+                            <div class="product-quick-actions">
+                                <button class="quick-btn buy-now-btn" data-id="6" data-name="Sudadera Crop Minimalist" data-price="1090" aria-label="Añadir al Carrito">
+                                    <i data-lucide="shopping-bag"></i> Agregar
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info-area">
+                            <h4 class="product-name">Sudadera Crop Minimalist</h4>
+                            <p class="product-category">PREMIUM HOODIES</p>
+                            <div class="product-price-row">
+                                <span class="price-current">$1,090.00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 7 -->
+                    <div class="product-card" id="prod-7">
+                        <div class="product-image-area">
+                            <img src="./assets/prod7.png" alt="Playera Oversize Ivory" class="product-img">
+                            <div class="product-quick-actions">
+                                <button class="quick-btn buy-now-btn" data-id="7" data-name="Playera Oversize Ivory" data-price="490" aria-label="Añadir al Carrito">
+                                    <i data-lucide="shopping-bag"></i> Agregar
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info-area">
+                            <h4 class="product-name">Playera Oversize Ivory</h4>
+                            <p class="product-category">CLASSIC TEES</p>
+                            <div class="product-price-row">
+                                <span class="price-current">$490.00</span>
+                                <span class="price-old">$590.00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 8 -->
+                    <div class="product-card" id="prod-8">
+                        <div class="product-image-area">
+                            <img src="./assets/prod8.png" alt="Gorra Redline Dad-Hat" class="product-img">
+                            <span class="product-badge red">POPULAR</span>
+                            <div class="product-quick-actions">
+                                <button class="quick-btn buy-now-btn" data-id="8" data-name="Gorra Redline Dad-Hat" data-price="350" aria-label="Añadir al Carrito">
+                                    <i data-lucide="shopping-bag"></i> Agregar
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info-area">
+                            <h4 class="product-name">Gorra Redline Dad-Hat</h4>
+                            <p class="product-category">ACCESORIOS</p>
+                            <div class="product-price-row">
+                                <span class="price-current">$350.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==========================================
+           6. SECCIÓN DE VALORES / CONFIANZA (OSCURA)
+           ========================================== -->
+        <section class="trust-section" id="trust-section">
+            <div class="container trust-layout">
+                <!-- Left Column: Elegant Logo Brand Badge -->
+                <div class="trust-brand-area">
+                    <div class="brand-badge-container">
+                        <img src="./assets/mascot_elegant.png" alt="Logotipo emblemático TIENDA" class="brand-badge-img">
+                    </div>
+                    <h3 class="trust-brand-title">TIENDA CLOTHING</h3>
+                    <p class="trust-brand-text">Desde 2018, diseñando prendas que no pasan de moda, confeccionadas localmente y hechas para resistir el paso del tiempo.</p>
+                </div>
+
+                <!-- Right Column: 4 Columns value highlights -->
+                <div class="trust-highlights-grid">
+                    <div class="highlight-item">
+                        <div class="highlight-icon"><i data-lucide="truck"></i></div>
+                        <h4 class="highlight-title">ENVÍO GRATUITO</h4>
+                        <p class="highlight-desc">En compras superiores a $100. Entregas exprés en 48-72 horas hábiles.</p>
+                    </div>
+
+                    <div class="highlight-item">
+                        <div class="highlight-icon"><i data-lucide="rotate-ccw"></i></div>
+                        <h4 class="highlight-title">CAMBIOS SENCILLOS</h4>
+                        <p class="highlight-desc">¿No es tu talla exacta? Realiza cambios de manera rápida y sin complicaciones en 15 días.</p>
+                    </div>
+
+                    <div class="highlight-item">
+                        <div class="highlight-icon"><i data-lucide="shield-check"></i></div>
+                        <h4 class="highlight-title">COMPRA SEGURA</h4>
+                        <p class="highlight-desc">Sistemas de pago encriptados de última generación para proteger toda tu información bancaria.</p>
+                    </div>
+
+                    <div class="highlight-item">
+                        <div class="highlight-icon"><i data-lucide="credit-card"></i></div>
+                        <h4 class="highlight-title">MEDIOS DE PAGO</h4>
+                        <p class="highlight-desc">Aceptamos transferencias, tarjetas de débito/crédito, PayPal y depósitos en tiendas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==========================================
+           7. HISTORIAS RECIENTES (BLOG SECCIÓN)
+           ========================================== -->
+        <section class="blog-section" id="blog-section">
+            <div class="container">
+                <div class="section-title-wrapper">
+                    <span class="section-subtitle">HISTORIAS DE CALLE</span>
+                    <h2 class="section-title">BLOGS RECIENTES</h2>
+                    <p class="section-desc">Sumérgete en la cultura, el arte del diseño textil y las tendencias globales de moda urbana.</p>
+                </div>
+
+                <div class="blog-grid">
+                    <!-- Blog Article 1 -->
+                    <article class="blog-card">
+                        <div class="blog-image-area">
+                            <div class="blog-img-placeholder design-grain-1">
+                                <span class="bg-card-huge">REDS</span>
+                            </div>
+                            <span class="blog-category-badge">DISEÑO</span>
+                        </div>
+                        <div class="blog-content-area">
+                            <time datetime="2026-05-01" class="blog-date">MAYO 01, 2026</time>
+                            <h3 class="blog-card-title">La Anatomía del Algodón de Algogrosor de 280 gramos</h3>
+                            <p class="blog-card-excerpt">Analizamos por qué los cortes pesados definen la caída perfecta en los hoodies y camisetas contemporáneas.</p>
+                            <a href="#blog-section" class="blog-read-link">LEER MÁS <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Blog Article 2 -->
+                    <article class="blog-card">
+                        <div class="blog-image-area">
+                            <div class="blog-img-placeholder design-grain-2">
+                                <span class="bg-card-huge">FASH</span>
+                            </div>
+                            <span class="blog-category-badge">MODA</span>
+                        </div>
+                        <div class="blog-content-area">
+                            <time datetime="2026-04-20" class="blog-date">ABRIL 20, 2026</time>
+                            <h3 class="blog-card-title">Estética Grunge y Bloques de Color en el Streetwear</h3>
+                            <p class="blog-card-excerpt">Cómo combinar colores saturados y tipografías imponentes sin perder la elegancia del minimalismo.</p>
+                            <a href="#blog-section" class="blog-read-link">LEER MÁS <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Blog Article 3 -->
+                    <article class="blog-card">
+                        <div class="blog-image-area">
+                            <div class="blog-img-placeholder design-grain-3">
+                                <span class="bg-card-huge">URB</span>
+                            </div>
+                            <span class="blog-category-badge">STREETWEAR</span>
+                        </div>
+                        <div class="blog-content-area">
+                            <time datetime="2026-04-12" class="blog-date">ABRIL 12, 2026</time>
+                            <h3 class="blog-card-title">Cuidado de Prendas: Consejos para Guardar tu Colección</h3>
+                            <p class="blog-card-excerpt">Guía rápida de lavado y planchado para alargar la resistencia de tus prendas premium indefinidamente.</p>
+                            <a href="#blog-section" class="blog-read-link">LEER MÁS <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==========================================
+           8. TESTIMONIOS (SLIDER AUTOMÁTICO / INTERACTIVO)
+           ========================================== -->
+        <section class="testimonials-section">
+            <div class="testimonials-overlay"></div>
+            <div class="container testimonials-container">
+                <div class="quote-icon-wrapper" aria-hidden="true">
+                    <span>“</span>
+                </div>
+                
+                <div class="testimonials-slider">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide active" id="slide-1">
+                        <p class="testimonial-text">
+                            "La calidad del algodón pesado de los hoodies de TIENDA es simplemente incomparable. Se nota la diferencia de peso y la caída oversize desde el primer momento en que te lo pones. Un clásico instantáneo."
+                        </p>
+                        <h4 class="testimonial-author">ALEJANDRO VARGAS</h4>
+                        <span class="testimonial-position">Diseñador Industrial & Coleccionista</span>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide" id="slide-2">
+                        <p class="testimonial-text">
+                            "Compré la gorra strapback y la playera negra. El envío llegó en 2 días a Monterrey en un empaque sumamente pulcro y elegante. Excelente experiencia de compra y atención posventa."
+                        </p>
+                        <h4 class="testimonial-author">MARÍA FERNANDA SÁNCHEZ</h4>
+                        <span class="testimonial-position">Estilista de Moda</span>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide" id="slide-3">
+                        <p class="testimonial-text">
+                            "Cuidar las costuras y el grosor del cuello es lo que hace a una marca verdaderamente premium. TIENDA tiene acabados perfectos que duran intactos lavado tras lavado. Totalmente recomendado."
+                        </p>
+                        <h4 class="testimonial-author">DANIEL GONZÁLEZ</h4>
+                        <span class="testimonial-position">Director Creativo</span>
+                    </div>
+                </div>
+
+                <!-- Slider Navigation Controls -->
+                <div class="slider-controls">
+                    <button class="control-arrow" id="slide-prev" aria-label="Testimonio Anterior"><i data-lucide="chevron-left"></i></button>
+                    <div class="control-dots" id="slide-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                    <button class="control-arrow" id="slide-next" aria-label="Testimonio Siguiente"><i data-lucide="chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==========================================
+           9. NEWSLETTER / SUSCRIPCIÓN (BLOQUE ROJO)
+           ========================================== -->
+        <section class="newsletter-section" id="newsletter-area">
+            <div class="container newsletter-container">
+                <!-- Columna Izquierda: Formulario e Información -->
+                <div class="newsletter-content">
+                    <span class="newsletter-tag">NUESTRA COMUNIDAD</span>
+                    <h2 class="newsletter-title">QUEREMOS SABER DE TI</h2>
+                    <p class="newsletter-desc">
+                        Regístrate para recibir información exclusiva de lanzamientos limitados, ofertas de temporada y acceso anticipado a nuestras colecciones privadas. Sin spam.
+                    </p>
+                    
+                    <form class="newsletter-form" id="newsletter-form-action">
+                        <div class="input-group">
+                            <input type="email" id="subscriber-email" class="email-input" placeholder="INGRESA TU CORREO ELECTRÓNICO" required aria-label="Correo Electrónico">
+                            <button type="submit" class="submit-btn" aria-label="Suscribirse">
+                                <span>SUSCRIBIRSE</span>
+                                <i data-lucide="arrow-right"></i>
+                            </button>
+                        </div>
+                    </form>
+                    <div class="newsletter-success-message" id="success-feedback">
+                        <i data-lucide="check-circle-2"></i>
+                        <span>¡Gracias! Te has registrado exitosamente. Te enviaremos tu acceso exclusivo muy pronto.</span>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Ilustración Lineal Elegante -->
+                <div class="newsletter-illustration-area">
+                    <img src="./assets/contact_phone.png" alt="Ilustración lineal refinada" class="newsletter-illustration-img">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==========================================
+       10. PIE DE PÁGINA (ORGANIZACIÓN OSCURA)
+       ========================================== -->
+    <footer class="footer-area" id="footer-area">
+        <div class="container footer-grid">
+            <!-- Brand Column -->
+            <div class="footer-brand-column">
+                <a href="#" class="brand-logo footer-logo">
+                    <span class="logo-main">TIENDA</span>
+                    <span class="logo-sub">CLOTHING CO.</span>
+                </a>
+                <p class="brand-bio">
+                    Diseño contemporáneo y confección urbana de la más alta calidad. Creamos piezas atemporales hechas para durar y reflejar una actitud audaz.
+                </p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                </div>
+            </div>
+
+            <!-- Column 1: Company -->
+            <div class="footer-links-column">
+                <h4 class="footer-column-title">COMPAÑÍA</h4>
+                <ul class="footer-links">
+                    <li><a href="#hero-area">Nosotros</a></li>
+                    <li><a href="#blog-section">Sostenibilidad</a></li>
+                    <li><a href="#blog-section">Historias de Calle</a></li>
+                    <li><a href="#footer-area">Tiendas Físicas</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 2: Account -->
+            <div class="footer-links-column">
+                <h4 class="footer-column-title">TU CUENTA</h4>
+                <ul class="footer-links">
+                    <li><a href="#hero-area">Iniciar Sesión</a></li>
+                    <li><a href="#hero-area">Registro</a></li>
+                    <li><a href="#hero-area">Mis Pedidos</a></li>
+                    <li><a href="#hero-area">Favoritos</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Help -->
+            <div class="footer-links-column">
+                <h4 class="footer-column-title">AYUDA</h4>
+                <ul class="footer-links">
+                    <li><a href="#trust-section">Guía de Envíos</a></li>
+                    <li><a href="#trust-section">Políticas de Cambios</a></li>
+                    <li><a href="#trust-section">Guía de Tallas</a></li>
+                    <li><a href="#footer-area">Preguntas Frecuentes</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Contact -->
+            <div class="footer-contact-column">
+                <h4 class="footer-column-title">SÍGUENOS</h4>
+                <p class="contact-info"><i data-lucide="phone"></i> (+593) 322 000 0000</p>
+                <p class="contact-info"><i data-lucide="mail"></i> soporte@TIENDAclothing.com</p>
+                <p class="contact-info"><i data-lucide="map-pin"></i> Calle de la Moda 123, Quito, Ecuador</p>
+                <p class="contact-info"><i data-lucide="clock"></i> Lun - Sáb: 9:00 AM - 7:00 PM</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p class="copyright">&copy; 2026 TIENDA CLOTHING CO. Todos los derechos reservados.</p>
+                <p class="crafted-text">Elegancia & Actitud Urbana</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CART NOTIFICATION DRAPDOWN DEMO -->
+    <div class="cart-toast" id="cart-toast-alert">
+        <i data-lucide="check"></i>
+        <div>
+            <h5 id="toast-prod-name">Sudadera Obsidian</h5>
+            <p>Añadido al carrito con éxito</p>
+        </div>
+    </div>
+
+    <!-- Script file -->
+    <script src="./app.js"></script>
+</body>
+</html>
